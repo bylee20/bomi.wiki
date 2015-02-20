@@ -60,6 +60,8 @@ mpv depends on lots of external components, and some bugs are originated from su
 In that case, the fundametal solution is to make a bug report to devs of those external libraries, but some bugs can be avoided by some kind of workarounds inside mpv.
 I can make my own fix if bomi uses forked mpv but it's not possible for system libmpv.
 
+And don't forget I have to give up some features for the integration.
+
 bomi is different from mpv. Even though they share same code, their policies are not same.
 If I agree with mpv's policy, there's no point to develop bomi. I would just use mpv.
 Forking mpv is the best option I found for bomi.
