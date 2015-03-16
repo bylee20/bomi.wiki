@@ -1,13 +1,13 @@
 # Requirements
 
-In order to build bomi, you need next tools:
+In order to build bomi, you need the following tools:
 
 * `g++` or `clang` which supports C++14
 * `pkg-config`
 * `python`
 * `git` if you try to build from git repository
 
-You have to prepare next libraries, too:
+You have to prepare the following libraries, too:
 
 * Qt5 >= 5.2
 * OpenGL >= 2.1 with framebuffer object support
@@ -52,13 +52,13 @@ For such case, you can build them with in-tree source.
 
 If you don't need in-tree build of FFmpeg and chardet, skip this section.
 
-* To build FFmpeg in-tree, run next:
+* To build FFmpeg in-tree, run the following:
 ```
 $ ./download-ffmpeg
 $ ./build-ffmpeg
 ```
 
-* To build chardet in-tree, run next:
+* To build chardet in-tree, run the following:
 ```
 $. /download-libchardet
 $. /build-libchardet
@@ -67,13 +67,13 @@ $. /build-libchardet
 ## Build bomi
 
 If you have any problem when building, please check Troubleshooting section.
-It may be helpful to check what you can configure using next command:
+It may be helpful to check what you can configure using the following command:
 ```
 $ ./configure --help
 ```
 
 ### Test purpose
-If you want to try bomi without install, run next commands in order to build bomi:
+If you want to try bomi without install, run the following commands in order to build bomi:
 ```
 $ ./configure
 $ make
@@ -85,7 +85,7 @@ The executable will be located at `./build/bomi` in source code directory.
 To install bomi, you have to decide the path to install.
 It can be spcified by `--prefix` option.
 By default, `--prefix=/usr/local` will be applied if you don't specify it which results to locate the executable at `/usr/local/bin/bomi` and other files (skins, translations, etc.) under `/usr/local/share`
-For instance, if you want to install into a directory named `bomi` in your home directory, run next:
+For instance, if you want to install into a directory named `bomi` in your home directory, run the following:
 ```
 $ ./configure --prefix=${HOME}/bomi
 $ make
