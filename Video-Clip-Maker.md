@@ -1,6 +1,35 @@
 With help of encoding functionality of mpv, bomi provides simple interface to create video clip since 0.9.7.
 You can find related menu in 'Video > Make Video Clip'.
 
+# File name template
+
+You can use next placeholders in file name.
+
+Time/data for creating file
+```
+%YEAR%, %YEAR_2%(2 digits),
+%MONTH%, %MONTH_0%, %MONTH_S%(short name), %MONTH_L%(long name),
+%DAY%, %DAY_0%,
+%HOUR%, %MIN%, %SEC%, %MSEC%, (without leading zero)
+%HOUR_0%, %MIN_0%, %SEC_0%, %MSEC_0% (with leading zero)
+```
+
+Playback information
+```
+%T_HOUR%, %T_MIN%, %T_SEC%, %T_MSEC%, (Start time without leading zero)
+%T_HOUR_0%, %T_MIN_0%, %T_SEC_0%, %T_MSEC_0%, (Start time with leading zero)
+%E_HOUR%, %E_MIN%, %E_SEC%, %E_MSEC%, (End time without leading zero)
+%E_HOUR_0%, %E_MIN_0%, %E_SEC_0%, %E_MSEC_0%, (End time with leading zero)
+%MEDIA_NAME%(file name or remote location),
+%MEDIA_DISPLAY_NAME%(display name in player),
+%COUNTER_n%(incremental counter with n digits),
+```
+Miscellaneous information
+```
+%UNIX%(UNIX timestamp in seconds)
+%UNIX_MS%(UNIX timestamp in milliseconds)
+%RAND_n%(random number with n digits)
+```
 # Container format
 
 Container format is determined automatically by extension name.
