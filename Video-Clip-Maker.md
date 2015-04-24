@@ -66,6 +66,8 @@ For full comprehensive description, you'd better read FFmpeg documentation.
 
 ## Recomended option for major codecs
 
+Note that recommended option is not for creating high quality result. It's for providing acceptable quality with compatiblity.
+
 #### libx264 (https://trac.ffmpeg.org/wiki/Encode/H.264)
 
 The default option would be create acceptable result.
