@@ -66,27 +66,27 @@ For full comprehensive description, you'd better read FFmpeg documentation.
 
 ## Recomended option for major codecs
 
-### libx264 (https://trac.ffmpeg.org/wiki/Encode/H.264)
+#### libx264 (https://trac.ffmpeg.org/wiki/Encode/H.264)
 
 The default option would be create acceptable result.
 
 Default option corresponds: `crf=23,preset=medium,profile=baseline`.
 
-### libvpx (https://trac.ffmpeg.org/wiki/Encode/VP8)
+#### libvpx (https://trac.ffmpeg.org/wiki/Encode/VP8)
 
 It's highily recommended to set `b` or `crf` option.
 If you remove all options, the result would be quite bad.
 
 `b=1M` or `crf=10` is recommended.
 
-### libvorbis (https://trac.ffmpeg.org/wiki/TheoraVorbisEncodingGuide)
+#### libvorbis (https://trac.ffmpeg.org/wiki/TheoraVorbisEncodingGuide)
 
 Never use `b` option for libvorbis. libvorbis is specialized for VBR.
 Available range for `q` option is 0-10, where 10 is highest quality.
 
 Default option which corresponds `q=3` would be fine.
 
-### libmp3lame (https://trac.ffmpeg.org/wiki/Encode/MP3)
+#### libmp3lame (https://trac.ffmpeg.org/wiki/Encode/MP3)
 
 Use `b` for CBR or `q` for VBR.
 
