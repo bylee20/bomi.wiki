@@ -44,7 +44,7 @@ Default option corresponds: `crf=23,preset=medium,profile=baseline`.
 
 * libvpx (https://trac.ffmpeg.org/wiki/Encode/VP8)
 
-It's highliy recommend set `b` or `crf` option.
+It's highily recommended to set `b` or `crf` option.
 If you remove all options, the result would be quite bad.
 `b=1M` or `crf=10` is recommended.
 
