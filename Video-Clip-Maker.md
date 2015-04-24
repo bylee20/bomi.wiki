@@ -35,7 +35,7 @@ Miscellaneous information
 Container format is determined automatically by extension name.
 For now, bomi provides next choices for extension: mkv, mp4, webm, gif.
 
-For each container, next combination of codes is recommended.
+For each container, next combination of codecs is recommended.
 
 * mkv: video codec: libx264, audio codec: libvorbis
 * mp4: video codec: libx264, audio codec: aac
